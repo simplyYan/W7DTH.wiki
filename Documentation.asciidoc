@@ -13,7 +13,7 @@ To use the W7DTH library, simply import it into your Go project:
 
 [source,go]
 ----
-import "path/to/w7dth"
+import "github.com/NervousGroove/W7DTH"
 ----
 
 == Usage
