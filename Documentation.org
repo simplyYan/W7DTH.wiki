@@ -1,0 +1,45 @@
+* W7DTH Encryption Library
+W7DTH is an encryption library for Go, designed to be easy, fast, lightweight, and effective.
+
+** Installation
+You can use "go get" to install W7DTH in your Go project. Make sure you already have a module (go mod). You can download it using the command:
+#+BEGIN_SRC bash
+go get github.com/NervousGroove/W7DTH
+#+END_SRC
+
+** Key Generation
+The Key function generates a new key or uses an existing one. If "generate" is passed as an argument, a new key is generated. Otherwise, the function expects a hexadecimal string to be passed as the key.
+#+BEGIN_SRC go
+w := w7dth.New()
+key, err := w.Key("generate") // Generates a new key
+// OR
+key, err := w.Key("existing_hexadecimal_key") // Uses an existing key
+#+END_SRC
+
+** Encryption
+The Encrypt function encrypts a string using the key generated or provided in the Key function. It returns the encrypted string.
+#+BEGIN_SRC go
+data := "Hello world"
+encryptedData, err := w.Encrypt(data)
+#+END_SRC
+
+** Decryption
+The Decrypt function decrypts a string using the key generated or provided in the Key function. It returns the decrypted string.
+#+BEGIN_SRC go
+decryptedData, err := w.Decrypt(encryptedData)
+#+END_SRC
+
+** Error Handling
+All functions return an error object as the second return value. Always check this error object before proceeding.
+#+BEGIN_SRC go
+key, err := w.Key("generate")
+if err != nil {
+    log.Fatal(err)
+}
+#+END_SRC
+
+** License
+W7DHT is licensed under BSD-Clause 3 and is open-source.
+
+** Contribution
+As W7DTH is completely open-source, you can contribute by adding, improving, or correcting features.
