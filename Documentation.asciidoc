@@ -1,0 +1,59 @@
+= W7DTH Cryptography Library
+:toc: right
+:icons: font
+:source-highlighter: pygments
+
+== Introduction
+
+The W7DTH library is a simple cryptography library written in Go. It provides basic encryption functionality using the SHA-256 hashing algorithm.
+
+== Installation
+
+To use the W7DTH library, simply import it into your Go project:
+
+[source,go]
+----
+import "path/to/w7dth"
+----
+
+== Usage
+
+=== Creating a new instance
+
+To create a new instance of the W7DTH library, use the `New` function:
+
+[source,go]
+----
+w := w7dth.New()
+----
+
+=== Generating a key
+
+To generate a new key, call the `key` method with the string "generate":
+
+[source,go]
+----
+key := w.key("generate")
+----
+
+=== Encrypting data
+
+To encrypt data, use the `Encrypt` method. This method takes two parameters: the data to be encrypted and the key to use for encryption:
+
+[source,go]
+----
+encryptedData := w.Encrypt("my data", key)
+----
+
+=== Decrypting data
+
+The `Decrypt` method is included for completeness, but it does not actually decrypt data. This is because SHA-256 is a one-way function:
+
+[source,go]
+----
+decryptedData := w.Decrypt(encryptedData, key) // This will always return an empty string
+----
+
+== Conclusion
+
+The W7DTH library provides a simple way to encrypt data using SHA-256. However, it is important to note that this is a one-way function and cannot be used for decryption.
