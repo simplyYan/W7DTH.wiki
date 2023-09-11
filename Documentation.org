@@ -10,7 +10,7 @@ go get github.com/NervousGroove/W7DTH
 ** Key Generation
 The Key function generates a new key or uses an existing one. If "generate" is passed as an argument, a new key is generated. Otherwise, the function expects a hexadecimal string to be passed as the key.
 #+BEGIN_SRC go
-w := w7dth.New()
+w := w7.New()
 key, err := w.Key("generate") // Generates a new key
 // OR
 key, err := w.Key("existing_hexadecimal_key") // Uses an existing key
