@@ -4,7 +4,7 @@ W7DTH is an encryption library for Go, designed to be easy, fast, lightweight, a
 ** Installation
 You can use "go get" to install W7DTH in your Go project. Make sure you already have a module (go mod). You can download it using the command:
 #+BEGIN_SRC bash
-go get github.com/NervousGroove/W7DTH
+go get github.com/simplyYan/W7DTH
 #+END_SRC
 
 ** Key Generation
